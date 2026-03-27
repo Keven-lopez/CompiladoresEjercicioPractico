@@ -11,12 +11,9 @@ PRINT    : [Pp][Rr][Ii][Nn][Tt] ;
 INT      : [Ii][Nn][Tt] ;
 
 
-ASDFG_KW
-    : [asdfg][asdfg][asdfg][asdfg][asdfg]
-    ;
-
 STRING
     : '"' (~["\r\n"])* '"'
+    | [asdfg][asdfg][asdfg][asdfg][asdfg]
     ;
 
 ID
